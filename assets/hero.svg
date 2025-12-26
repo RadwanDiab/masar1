@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+  <title id="title">صورة منصّة المسار</title>
+  <desc id="desc">صورة توضيحية تُظهر نص "المسار" كعنصر مرئي رئيسي.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7b4bd1" />
+      <stop offset="100%" stop-color="#5a2ea0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" rx="12" />
+  <!-- subtle golden accent circle -->
+  <circle cx="860" cy="60" r="14" fill="#ffd54a" opacity="0.95" />
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="48" text-anchor="middle">
+    <text x="50%" y="45%">منصة</text>
+    <text x="50%" y="65%" font-size="72">"المسار"</text>
+  </g>
+</svg>

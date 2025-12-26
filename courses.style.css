@@ -1,0 +1,212 @@
+/* تنسيقات خاصة بصفحة المقررات الدراسية */
+
+.course-controls {
+    margin: 20px 0;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.sort-wrap {
+    margin-inline-start: auto;
+}
+.sort-select {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--bg-card);
+    color: var(--text-body);
+}
+
+.search-input {
+    flex: 1 1 280px;
+    max-width: 520px;
+    padding: 12px 14px 12px 40px; /* space for icon */
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: linear-gradient(180deg, #ffffff, #f9fafb);
+    color: var(--text-body);
+    box-shadow: 0 2px 6px rgba(16,24,40,0.06);
+    transition: border-color var(--ui-duration) var(--ui-ease), box-shadow var(--ui-duration) var(--ui-ease), filter var(--ui-duration) var(--ui-ease);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%236c757d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='15' y2='15'%3E%3C/line%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left 12px center;
+}
+
+.search-input::placeholder { color: #9aa1a9; opacity: 0.9 }
+.search-input:hover { border-color: #cfd4da; filter: brightness(1.02) }
+.search-input:focus, .search-input:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(234,224,207,0.35), 0 6px 18px rgba(16,24,40,0.08);
+}
+
+/* Hide default WebKit search cancel button for consistent look */
+input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none }
+.filter-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+/* chip-style filter buttons (match library look) */
+.filter-btn {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--bg-card);
+    color: var(--text-body);
+    cursor: pointer;
+    transition: background-color var(--ui-duration) var(--ui-ease), transform var(--ui-duration) var(--ui-ease);
+}
+
+.filter-btn.active {
+    background: var(--accent);
+    color: var(--primary);
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(33,52,72,0.12);
+}
+/* تنسيقات خاصة بصفحة المقررات الدراسية */
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+/* Page header styling for classic academic look */
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--primary);
+    font-size: 2em;
+    margin-bottom: 6px;
+}
+.intro-text {
+    color: #5b5853;
+    font-size: 1.05em;
+    margin-bottom: 18px;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(16,24,40,0.04);
+    border-left: 6px solid rgba(111,66,193,0.08);
+    border-radius: 12px;
+    padding: 26px;
+    box-shadow: 0 8px 26px rgba(16,24,40,0.06);
+    transition: transform 260ms ease, box-shadow 260ms ease, border-radius 260ms ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.course-card h2 {
+    color: var(--primary);
+    margin-top: 0;
+    font-size: 1.5em;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.course-card p {
+    color: #212529;
+    flex-grow: 1;
+    margin-bottom: 18px;
+    line-height: 1.65;
+}
+
+/* Favorite button removed */
+
+/* course start button — align with primary CTA gradient */
+.course-card .btn {
+    background: var(--primary-gradient);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    box-shadow: 0 6px 16px rgba(33, 52, 72, 0.35);
+    transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+    text-decoration: none;
+}
+.course-card .btn:hover,
+.course-card .btn:focus {
+    background: var(--primary-gradient);
+    color: #fff;
+    transform: translateY(-3px);
+    filter: brightness(1.05);
+    box-shadow: 0 10px 28px rgba(33, 52, 72, 0.45);
+    border-radius: 14px;
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: transparent;
+    color: var(--primary-dark);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid var(--primary-dark);
+    transition: background-color 220ms ease, color 220ms ease, transform 220ms ease, border-radius 220ms ease;
+    align-self: flex-start;
+    font-weight: 700;
+}
+
+.btn:hover, .btn:focus {
+    background: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-3px);
+    border-radius: 12px;
+}
+
+/* لا خطوط تحت الأزرار داخل شبكة المقررات */
+.courses-grid .btn::after {
+    content: none;
+    display: none;
+}
+
+/* course meta */
+.course-meta { display:flex; gap:10px; align-items:center; margin-bottom:10px }
+.course-meta .badge { background: transparent; color: #000; border:1px solid var(--accent); padding:4px 8px; border-radius:6px; font-weight:700; font-family: Georgia, 'Times New Roman', serif }
+.course-meta small { color:#6c757d; font-size:0.9em }
+
+/* course tags */
+.course-tags { display:flex; gap:6px; flex-wrap:wrap; margin: 8px 0 16px }
+.course-tag { padding:4px 10px; border:1px dashed var(--border-color); border-radius:999px; font-size:0.85em; color:#6c757d; background: rgba(16,24,40,0.02) }
+
+/* Courses hero */
+.courses-hero {
+    background: var(--primary-gradient);
+    color: #fff;
+    padding: 24px 0;
+    margin-bottom: 8px;
+}
+.courses-hero h1 {
+    -webkit-text-fill-color: #fff;
+    color: #fff;
+}
+.courses-hero .intro-text {
+    color: rgba(255,255,255,0.9);
+    border: none;
+    margin-bottom: 12px;
+}
+.hero-stats { display:flex; gap:12px; flex-wrap:wrap }
+.hero-stat { background: rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:10px; padding:6px 10px; display:inline-flex; gap:6px; align-items:center }
+.hero-stat .num { font-weight:800 }
+.hero-stat .label { opacity:0.9 }
+
+/* تنسيقات التجاوبية */
+@media (max-width: 768px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+}

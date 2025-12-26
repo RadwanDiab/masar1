@@ -1,0 +1,84 @@
+/* تنسيقات خاصة بدرس Flexbox */
+
+.lesson-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.lesson-content h2 {
+    color: var(--primary);
+    margin-top: 40px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.lesson-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.code-example {
+    background-color: #f7f6f4;
+    border-right: 5px solid var(--primary-dark);
+    padding: 15px;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.code-example pre {
+    margin: 0;
+    font-family: monospace;
+    font-size: 1em;
+    color: #212529;
+}
+
+/* أمثلة Flexbox التوضيحية */
+.flex-example {
+    background-color: #e9ecef;
+    border: 2px solid var(--primary); 
+    padding: 10px;
+    margin: 20px 0;
+    min-height: 150px;
+    display: flex; /* تفعيل Flexbox */
+}
+
+.flex-item {
+    background-color: var(--primary);
+    color: white;
+    padding: 15px;
+    margin: 5px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+    flex-shrink: 0; /* لمنع العناصر من الانكماش */
+}
+
+.example-label {
+    font-style: italic;
+    color: #6c757d;
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+/* مثال justify-content */
+.justify-example {
+    justify-content: space-between;
+}
+
+/* مثال align-items */
+.align-example {
+    align-items: center;
+}
+
+.align-example .short {
+    height: 50px;
+}
+
+.align-example .tall {
+    height: 100px;
+}
+
+/* Demo embed section removed */

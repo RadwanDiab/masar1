@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسار - درس نموذج الصندوق</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <link rel="stylesheet" href="box-model.style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="assets/new-logo.png" alt="شعار منصة المسار" class="logo-img"><span class="logo-text">المسار</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="courses.html" class="active">المقررات الدراسية</a></li>
+                <li><a href="library.html">المكتبة الرقمية</a></li>
+                <li><a href="blog.html">المدونة التعليمية</a></li>
+                <li><a href="about.html">من نحن / اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="lesson-header">
+            <h1>درس: نموذج الصندوق (Box Model)</h1>
+            <p class="intro-text">كل عنصر HTML يُعامل كصندوق (Box). نموذج الصندوق هو مفهوم أساسي لفهم كيفية عمل الهوامش والحشوات والحدود.</p>
+        </section>
+
+        <section class="lesson-content">
+            <h2>مكونات نموذج الصندوق</h2>
+            <ol>
+                <li>**المحتوى (Content):** المنطقة التي يظهر فيها النص أو الصور.</li>
+                <li>**الحشوة (Padding):** مساحة شفافة حول المحتوى، داخل الحدود.</li>
+                <li>**الحدود (Border):** خط يحيط بالحشوة والمحتوى.</li>
+                <li>**الهامش (Margin):** مساحة شفافة خارج الحدود، تستخدم للفصل بين العناصر.</li>
+            </ol>
+
+            <div class="box-model-example">
+                <div class="box-content">المحتوى</div>
+            </div>
+            <p class="example-label">مثال يوضح المكونات الأربعة للصندوق.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="تذييل الموقع">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo" aria-label="الرئيسية - المسار"><img src="assets/new-logo.png" alt="شعار المسار" class="footer-logo-img"></a>
+          <p>منصة "المسار" منصة تعليمية عملية تُمكّن المتعلّمين والمعلمين من الوصول إلى محتوى عملي ومنهجي.</p>
+        </div>
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="courses.html">المقررات</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+            <li><a href="blog.html">المدونة</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>تواصل</h3>
+          <p>البريد: <a href="mailto:info@almasar.edu">info@almasar.edu</a></p>
+          <p>الهاتف: +966 50 123 4567</p>
+        </div>
+        <div class="footer-social">
+          <h3>تابعنا</h3>
+          <div class="social-icons" role="navigation" aria-label="روابط تواصل اجتماعي">
+            <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z"/></svg></a>
+            <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3.-0.9 3.-0.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z"/></svg></a>
+            <a href="#" class="social" aria-label="RSS"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <small>&copy; 2025 المسار. جميع الحقوق محفوظة.</small>
+          <a href="#" class="back-to-top">إلى الأعلى ↑</a>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>

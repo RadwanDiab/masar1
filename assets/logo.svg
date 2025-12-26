@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">شعار منصة المسار</title>
+  <desc id="logoDesc">شعار بسيط يتضمن حرف الميم وتدرج تيّال يمثل هوية منصة المسار</desc>
+  <defs>
+    <linearGradient id="lg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7b4bd1" />
+      <stop offset="100%" stop-color="#5a2ea0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="30" fill="url(#lg)" />
+  <!-- golden accent -->
+  <circle cx="150" cy="40" r="8" fill="#ffd54a" opacity="0.95" />
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="50%" y="52%" font-size="80">م</text>
+  </g>
+</svg>

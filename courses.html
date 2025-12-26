@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المسار - المقررات الدراسية</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css"> <!-- لاستخدام تنسيقات شريط التنقل المشتركة -->
+  <link rel="stylesheet" href="courses.style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html"><img src="assets/new-logo.png" alt="شعار منصة المسار" class="logo-img"><span
+            class="logo-text">المسار</span></a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">الصفحة الرئيسية</a></li>
+        <li><a href="courses.html" class="active">المقررات الدراسية</a></li>
+        <li><a href="library.html">المكتبة الرقمية</a></li>
+        <li><a href="blog.html">المدونة التعليمية</a></li>
+        <li><a href="about.html">من نحن / اتصل بنا</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section class="courses-hero full-bleed" aria-label="مقدمة المقررات">
+      <div class="container">
+        <h1>المقررات الدراسية</h1>
+        <p class="intro-text">اكتشف مسارك التعليمي من خلال مجموعة من المقررات المتخصصة في تقنيات الويب، مع التركيز على HTML و CSS.</p>
+        <div class="hero-stats" role="list" aria-label="إحصاءات سريعة">
+          <div class="hero-stat" role="listitem"><span class="num">+15</span><span class="label">مقرر</span></div>
+          <div class="hero-stat" role="listitem"><span class="num">4</span><span class="label">مسارات</span></div>
+          <div class="hero-stat" role="listitem"><span class="num">متدرّج</span><span class="label">من مبتدئ لمتقدم</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+
+      <div class="course-controls">
+        <input type="search" id="courseSearch" class="search-input" placeholder="ابحث عن درس..." aria-label="بحث في المقررات">
+        <div class="filter-buttons" role="group" aria-label="تصفية حسب المستوى والتقنية">
+          <button type="button" class="filter-btn chip active" data-filter="all" aria-pressed="true">الكل</button>
+          
+          <button type="button" class="filter-btn chip" data-filter="beginner" aria-pressed="false">مبتدئ</button>
+          <button type="button" class="filter-btn chip" data-filter="intermediate" aria-pressed="false">متوسط</button>
+          <button type="button" class="filter-btn chip" data-filter="advanced" aria-pressed="false">متقدم</button>
+          <button type="button" class="filter-btn chip" data-filter="html-css" aria-pressed="false">HTML/CSS</button>
+          <button type="button" class="filter-btn chip" data-filter="responsive" aria-pressed="false">تصميم متجاوب</button>
+        </div>
+        <div class="sort-wrapper">
+          <label for="sortCourses" class="sr-only">ترتيب</label>
+          <select id="sortCourses" class="sort-select" aria-label="ترتيب المقررات">
+            <option value="default">الترتيب الافتراضي</option>
+            <option value="title">العنوان (ألف-ياء)</option>
+            <option value="level">المستوى</option>
+            <option value="weeks">المدة (الأقصر أولاً)</option>
+          </select>
+        </div>
+      </div>
+
+    <section class="courses-grid" id="coursesGrid">
+      <!-- بطاقة درس أساسيات CSS -->
+      <div class="course-card" data-tech="html-css" data-level="beginner" data-weeks="3">
+        
+        <div class="course-meta"><span class="badge">مبتدئ</span><small>3 أسابيع</small></div>
+        <h2>أساسيات CSS</h2>
+        <p>تعلم كيفية اختيار العناصر وتطبيق الألوان والخطوط والخلفيات. أساس كل مطور ويب.</p>
+        <a href="css-basics.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- بطاقة درس Box Model -->
+      <div class="course-card" data-tech="html-css" data-level="intermediate" data-weeks="2">
+        
+        <div class="course-meta"><span class="badge">أساسي</span><small>2 أسابيع</small></div>
+        <h2>نموذج الصندوق (Box Model)</h2>
+        <p>فهم كيفية عمل الهوامش (Margin)، الحشوات (Padding)، والحدود (Border) للتحكم في أبعاد العناصر.</p>
+        <a href="box-model.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- بطاقة درس Flexbox -->
+      <div class="course-card" data-tech="flexbox responsive" data-level="intermediate" data-weeks="4">
+        
+        <div class="course-meta"><span class="badge">متوسط</span><small>4 أسابيع</small></div>
+        <h2>تخطيط الصفحة باستخدام Flexbox</h2>
+        <p>تعلم كيفية بناء تخطيطات مرنة ومتجاوبة بسهولة باستخدام نظام Flexbox.</p>
+        <a href="flexbox.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- بطاقة درس Grid -->
+      <div class="course-card" data-tech="grid responsive" data-level="advanced" data-weeks="5">
+        
+        <div class="course-meta"><span class="badge">متقدم</span><small>5 أسابيع</small></div>
+        <h2>تخطيط الصفحة باستخدام Grid</h2>
+        <p>اكتشف قوة CSS Grid في إنشاء تخطيطات شبكية معقدة ثنائية الأبعاد.</p>
+        <a href="grid.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- بطاقة درس الألوان والخطوط -->
+      <div class="course-card" data-tech="html-css typography" data-level="intermediate" data-weeks="2">
+        
+        <div class="course-meta"><span class="badge">أساسي</span><small>2 أسابيع</small></div>
+        <h2>الألوان والخطوط</h2>
+        <p>التحكم في جمالية الموقع من خلال اختيار الألوان المناسبة وتنسيق الخطوط بشكل احترافي.</p>
+        <a href="colors-fonts.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- بطاقة درس التجاوبية -->
+      <div class="course-card" data-tech="responsive" data-level="intermediate" data-weeks="3">
+        
+        <div class="course-meta"><span class="badge">متوسط</span><small>3 أسابيع</small></div>
+        <h2>التصميم المتجاوب (Media Queries)</h2>
+        <p>كيفية جعل موقعك يبدو رائعًا على جميع الأجهزة باستخدام استعلامات الوسائط.</p>
+        <a href="responsive.html" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <!-- دورات تقنية إضافية -->
+      <div class="course-card" data-tech="javascript" data-level="beginner" data-weeks="3">
+        
+        <div class="course-meta"><span class="badge">مبتدئ</span><small>3 أسابيع</small></div>
+        <h2>أساسيات JavaScript</h2>
+        <p>تعلّم المتغيرات، الشروط، الحلقات والتعامل مع DOM لبناء صفحات تفاعلية.</p>
+        <a href="#" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <div class="course-card" data-tech="git version-control" data-level="intermediate" data-weeks="2">
+        
+        <div class="course-meta"><span class="badge">أساسي</span><small>2 أسابيع</small></div>
+        <h2>Git و GitHub للمطورين</h2>
+        <p>إدارة الإصدارات، إنشاء الفروع، والرفع إلى GitHub لتعاون أكثر فعالية.</p>
+        <a href="#" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <div class="course-card" data-tech="typescript javascript" data-level="intermediate" data-weeks="3">
+        
+        <div class="course-meta"><span class="badge">متوسط</span><small>3 أسابيع</small></div>
+        <h2>مقدمة في TypeScript</h2>
+        <p>إضافة الأنواع إلى JavaScript لكتابة شيفرة أوضح وأقل أخطاءً في المشروعات المتوسطة.</p>
+        <a href="#" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <div class="course-card" data-tech="ui-ux design" data-level="intermediate" data-weeks="2">
+        
+        <div class="course-meta"><span class="badge">أساسي</span><small>2 أسابيع</small></div>
+        <h2>مبادئ UI/UX للمطورين</h2>
+        <p>مبادئ التصميم الجيد، التسلسل البصري، واختيارات الألوان والخطوط لواجهات أفضل.</p>
+        <a href="#" class="btn">ابدأ الدرس</a>
+      </div>
+
+      <div class="course-card" data-tech="performance web" data-level="advanced" data-weeks="3">
+        <div class="course-meta"><span class="badge">متقدم</span><small>3 أسابيع</small></div>
+        <h2>أداء الويب وتحسينه</h2>
+        <p>تقليل وقت التحميل عبر تحسين الصور، الكاش، وتقسيم الشيفرة لتحسين تجربة المستخدم.</p>
+        <a href="#" class="btn">ابدأ الدرس</a>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo" aria-label="تذييل الموقع">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="footer-logo" aria-label="الرئيسية - المسار"><img src="assets/new-logo.png"
+            alt="شعار المسار" class="footer-logo-img"></a>
+        <p>منصة "المسار" منصة تعليمية عملية تُمكّن المتعلّمين والمعلمين من الوصول إلى محتوى عملي ومنهجي.</p>
+      </div>
+      <div class="footer-links">
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="index.html">الصفحة الرئيسية</a></li>
+          <li><a href="courses.html">المقررات</a></li>
+          <li><a href="library.html">المكتبة</a></li>
+          <li><a href="blog.html">المدونة</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>تواصل</h3>
+        <p>البريد: <a href="mailto:info@almasar.edu">info@almasar.edu</a></p>
+        <p>الهاتف: +966 50 123 4567</p>
+      </div>
+      <div class="footer-social">
+        <h3>تابعنا</h3>
+        <div class="social-icons" role="navigation" aria-label="روابط تواصل اجتماعي">
+          <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path
+                d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z" />
+            </svg></a>
+          <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path
+                d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+            </svg></a>
+          <a href="#" class="social" aria-label="RSS"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path
+                d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+            </svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <small>&copy; 2025 المسار. جميع الحقوق محفوظة.</small>
+        <a href="#" class="back-to-top">إلى الأعلى ↑</a>
+      </div>
+    </div>
+    
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

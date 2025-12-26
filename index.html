@@ -1,0 +1,372 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسار - منصة تعليمية</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home">
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="assets/new-logo.png" alt="شعار منصة المسار"
+                        class="logo-img"><span class="logo-text">المسار</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الصفحة الرئيسية</a></li>
+                <li><a href="courses.html">المقررات الدراسية</a></li>
+                <li><a href="library.html">المكتبة الرقمية</a></li>
+                <li><a href="blog.html">المدونة التعليمية</a></li>
+                <li><a href="about.html">من نحن / اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80"
+                srcset="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60 800w, https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=70 1200w, https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80 1600w"
+                sizes="100vw" alt="طلاب يتعلمون معًا على أجهزة الحاسوب" class="hero-photo" loading="lazy">
+            <div class="hero-overlay" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1>منصة "المسار" التعليمية</h1>
+            <p class="intro-text">منصة "المسار" التعليمية هي مبادرة رقمية تهدف إلى إحداث نقلة نوعية في مجال التعليم
+                الإلكتروني، وتوفير بيئة تعليمية متكاملة تلبي احتياجات الطلاب والمعلمين في العصر الرقمي.</p>
+            <p>منصة تعليمية شاملة تمكن الطلاب من الوصول إلى المعرفة في أي وقت ومن أي مكان، باستخدام أحدث تقنيات
+                الويب،
+                مع الحفاظ على سهولة وبساطة الاستخدام.</p>
+            <div class="hero-actions">
+                <a href="courses.html" class="btn cta-primary">ابدأ التعلم الآن</a>
+                <a href="#featured-courses" class="btn cta-secondary">تصفح الدورات</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section class="stats-section">
+            <div class="stat-item">
+                <span class="stat-number">+15</span>
+                <span class="stat-label">مقرر دراسي</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">+500</span>
+                <span class="stat-label">طالب مسجل</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">+50</span>
+                <span class="stat-label">ساعة فيديو</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">تقييم الطلاب</span>
+            </div>
+        </section>
+
+        <section id="featured-courses" class="featured-courses">
+            <h2>أحدث المقررات</h2>
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-meta"><span class="badge">مبتدئ</span><small>3 أسابيع</small></div>
+                    <h3>أساسيات CSS</h3>
+                    <p>تعلم كيفية اختيار العناصر وتطبيق الألوان والخطوط. أساس كل مطور ويب.</p>
+                    <a href="css-basics.html" class="btn">ابدأ الدرس</a>
+                </div>
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-meta"><span class="badge">أساسي</span><small>2 أسابيع</small></div>
+                    <h3>نموذج الصندوق (Box Model)</h3>
+                    <p>فهم الهوامش والحشوات والحدود للتحكم في أبعاد العناصر بدقة.</p>
+                    <a href="box-model.html" class="btn">ابدأ الدرس</a>
+                </div>
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-meta"><span class="badge">متوسط</span><small>4 أسابيع</small></div>
+                    <h3>Flexbox</h3>
+                    <p>تعلم كيفية بناء تخطيطات مرنة ومتجاوبة بسهولة باستخدام Flexbox.</p>
+                    <a href="flexbox.html" class="btn">ابدأ الدرس</a>
+                </div>
+            </div>
+            <div class="view-all-container">
+                <a href="courses.html" class="btn secondary">عرض جميع المقررات</a>
+            </div>
+        </section>
+
+        <section class="learning-path">
+            <h2>مسارك التعليمي</h2>
+            <p class="intro-text" style="text-align: center; margin-bottom: 40px;">خطوات مدروسة تأخذك من البداية حتى
+                الاحتراف</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">1</div>
+                    <div class="timeline-content">
+                        <h3>المبتدئ</h3>
+                        <p>تعلّم أساسيات الويب (HTML & CSS) وفهم كيفية بناء الصفحات.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">2</div>
+                    <div class="timeline-content">
+                        <h3>المتوسط</h3>
+                        <p>إتقان التخطيط (Flexbox & Grid) وجعل المواقع متجاوبة.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">3</div>
+                    <div class="timeline-content">
+                        <h3>المتقدم</h3>
+                        <p>تعلم JavaScript والتفاعل مع واجهة المستخدم (DOM).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">4</div>
+                    <div class="timeline-content">
+                        <h3>المحترف</h3>
+                        <p>بناء تطبيقات كاملة باستخدام أطر عمل حديثة وبناء معرض أعمالك.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="instructors">
+            <h2>نخبة من المدربين</h2>
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="instructor-img"><img src="assets/trainers/sara.jpg"
+                            data-fallback="assets/trainers/trainer-1.svg" alt="صورة سارة أحمد" class="instructor-photo"
+                            loading="lazy" decoding="async"></div>
+                    <h3>سارة أحمد</h3>
+                    <p class="role">كبيرة مهندسي الواجهات</p>
+                    <div class="instructor-social" aria-label="روابط المدرب">
+                        <a href="#" class="social" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social" aria-label="موقع شخصي/RSS">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-img"><img src="assets/trainers/mohamed.jpg"
+                            data-fallback="assets/trainers/trainer-2.svg" alt="صورة محمد علي" class="instructor-photo"
+                            loading="lazy" decoding="async"></div>
+                    <h3>محمد علي</h3>
+                    <p class="role">خبير Full Stack</p>
+                    <div class="instructor-social" aria-label="روابط المدرب">
+                        <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="موقع شخصي/RSS"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-img"><img src="assets/trainers/laila.jpg"
+                            data-fallback="assets/trainers/trainer-3.svg" alt="صورة ليلى حسن" class="instructor-photo"
+                            loading="lazy" decoding="async"></div>
+                    <h3>ليلى حسن</h3>
+                    <p class="role">مصممة UX/UI</p>
+                    <div class="instructor-social" aria-label="روابط المدرب">
+                        <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1 .9C9.4 8.9 6.6 7.3 4.8 4.8c-.3 .6-.5 1.2-.5 2 0 1.4 .7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3 .1-.7 .2-1 .2-.2 0-.4 0-.6-.1 .4 1.3 1.6 2.2 3.1 2.3-1.1 .9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5 c.6-.4 1.2-1 1.6-1.6-.6 .3-1.4 .6-2.1 .7z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="موقع شخصي/RSS"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M6.2 17.8c-.9 0-1.6 .7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <div class="instructor-img"><img src="assets/trainers/omar.jpg"
+                            data-fallback="assets/trainers/trainer-4.svg" alt="صورة عمر خالد" class="instructor-photo"
+                            loading="lazy" decoding="async"></div>
+                    <h3>عمر خالد</h3>
+                    <p class="role">استشاري تعليمي</p>
+                    <div class="instructor-social" aria-label="روابط المدرب">
+                        <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9 .6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7 .1-.7 .1-.7 1.2 .1 1.9 1.2 1.9 1.2 1 .1 1.7 .7 2.3 .9 .1-.8 .4-1.4 .8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2 .4-2.1 1.1-2.9-.1-.3-.5-1.4 .1-2.8 0 0 .9-.3 3 .9 .8-.2 1.6-.3 2.4-.3s1.6 .1 2.4 .3c2.1-1.2 3-.9 3-.9 .6 1.4 .2 2.5 .1 2.8 .7 .8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3 .4 .4 .8 1.1 .8 2.2v3.3c0 .3 .2 .6 .7 .5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M22 5.9c-.6 .3-1.2 .5-1.9 .6 .7-.4 1.2-1 1.5-1.7-.6 .4-1.3 .6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6 .1 .9C9.4 8.9 6.6 7.3 4.8 4.8c-.3 .6-.5 1.2-.5 2 0 1.4 .7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3 .1-.7 .2-1 .2-.2 0-.4 0-.6-.1 .4 1.3 1.6 2.2 3.1 2.3-1.1 .9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5 c.6-.4 1.2-1 1.6-1.6-.6 .3-1.4 .6-2.1 .7z" />
+                            </svg></a>
+                        <a href="#" class="social" aria-label="موقع شخصي/RSS"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M6.2 17.8c-.9 0-1.6 .7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-blog">
+            <div class="section-header-flex">
+                <h2>جديد المدونة</h2>
+                <a href="blog.html" class="link-arrow">عرض كل المقالات &larr;</a>
+            </div>
+            <div class="blog-grid-home">
+                <article class="blog-card-mini">
+                    <h3>لماذا Flexbox؟</h3>
+                    <p>اكتشف كيف يسهل Flexbox عملية تصميم التخطيطات...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </article>
+                <article class="blog-card-mini">
+                    <h3>أدوات CSS</h3>
+                    <p>أهم 5 أدوات يحتاجها كل مطور واجهات أمامية...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </article>
+                <article class="blog-card-mini">
+                    <h3>دليل Grid</h3>
+                    <p>شرح مبسط لنظام الشبكة CSS Grid وتطبيقاته...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="testimonials">
+            <h2>ماذا يقول طلابنا</h2>
+            <div class="testimonial-grid">
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"منصة المسار غيرت طريقتي في الدراسة تماماً. المحتوى منظم وسهل الفهم، والتمارين ساعدتني
+                            كثيراً."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">أ</div>
+                        <div class="author-info">
+                            <strong>أحمد محمد</strong>
+                            <span>طالب جامعي</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"أفضل منصة تعليمية عربية واجهتها. التصميم مريح للعين والمواد التعليمية شاملة."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">س</div>
+                        <div class="author-info">
+                            <strong>سارة علي</strong>
+                            <span>متعلمة ذاتية</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"المكتبة الرقمية كنز حقيقي! وجدت فيها مراجع كنت أبحث عنها منذ فترة طويلة."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">خ</div>
+                        <div class="author-info">
+                            <strong>خالد عمر</strong>
+                            <span>باحث</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر الدروس والنصائح التقنية مباشرة في بريدك الإلكتروني.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="btn cta">اشترك الآن</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="تذييل الموقع">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="footer-logo" aria-label="الرئيسية - المسار"><img src="assets/new-logo.png"
+                        alt="شعار المسار" class="footer-logo-img"></a>
+                <p>منصة "المسار" منصة تعليمية عملية تُمكّن المتعلّمين والمعلمين من الوصول إلى محتوى عملي ومنهجي.</p>
+            </div>
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الصفحة الرئيسية</a></li>
+                    <li><a href="courses.html">المقررات</a></li>
+                    <li><a href="library.html">المكتبة</a></li>
+                    <li><a href="blog.html">المدونة</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>تواصل</h3>
+                <p>البريد: <a href="mailto:info@almasar.edu">info@almasar.edu</a></p>
+                <p>الهاتف: +966 50 123 4567</p>
+            </div>
+            <div class="footer-social">
+                <h3>تابعنا</h3>
+                <div class="social-icons" role="navigation" aria-label="روابط تواصل اجتماعي">
+                    <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z" />
+                        </svg></a>
+                    <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z" />
+                        </svg></a>
+                    <a href="#" class="social" aria-label="RSS"><svg viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path
+                                d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z" />
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <small>&copy; 2025 المسار. جميع الحقوق محفوظة.</small>
+                <a href="#" class="back-to-top">إلى الأعلى ↑</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

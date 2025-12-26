@@ -1,0 +1,67 @@
+/* تنسيقات خاصة بدرس الألوان والخطوط */
+
+.lesson-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.lesson-content h2 {
+    color: var(--primary);
+    margin-top: 40px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.lesson-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.lesson-content ul {
+    margin-right: 20px;
+    margin-bottom: 20px;
+    list-style-type: disc;
+}
+
+/* مثال الألوان */
+.color-palette {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.color-box {
+    width: 100px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* مثال الخطوط */
+.font-example {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.large-font {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.small-font {
+    font-size: 0.9em;
+    font-weight: normal;
+    color: var(--primary-dark);
+}

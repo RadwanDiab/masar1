@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>معاينة شعارات المسار</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background:#f7f7fb; color:#222; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+    .card { background:#fff; padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(0,0,0,0.06); text-align:center }
+    svg { max-width:160px; height:auto; display:block; margin:0 auto 8px }
+    .label { font-weight:700; color:#333 }
+    .desc { color:#666; font-size:0.95em; margin-top:6px }
+    .actions { margin-top:12px }
+    a.btn { text-decoration:none; background: var(--primary-gradient);color:#fff;padding:8px 12px;border-radius:6px }
+  </style>
+</head>
+<body>
+  <h1>معاينة شعارات منصة المسار</h1>
+  <p>اختر الشعار الذي تفضله ثم أخبرني باسم الملف (A/B/C) أو اطلب تعديلًا.</p>
+  <div class="grid">
+    <div class="card">
+      <object type="image/svg+xml" data="logo-variant-a.svg">variant A</object>
+      <div class="label">Variant A — علامة دائرية</div>
+      <div class="desc">حرف "م" داخل دائرة بتدرج بنفسجي، مناسب كأيقونة/favicon.</div>
+      <div class="actions"><a class="btn" href="logo-variant-a.svg" download>تحميل</a></div>
+    </div>
+    <div class="card">
+      <object type="image/svg+xml" data="logo-variant-b.svg">variant B</object>
+      <div class="label">Variant B — أيقونة كتاب + نص</div>
+      <div class="desc">يضم أيقونة تمثل مكتبة ومسار، مع وورد مارك جانبي.</div>
+      <div class="actions"><a class="btn" href="logo-variant-b.svg" download>تحميل</a></div>
+    </div>
+    <div class="card">
+      <object type="image/svg+xml" data="logo-variant-c.svg">variant C</object>
+      <div class="label">Variant C — Wordmark</div>
+      <div class="desc">اسم المنصة مصمم بأسلوب هندسي؛ مناسب للهوية البصرية.</div>
+      <div class="actions"><a class="btn" href="logo-variant-c.svg" download>تحميل</a></div>
+    </div>
+  </div>
+</body>
+</html>

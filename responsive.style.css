@@ -1,0 +1,65 @@
+/* تنسيقات خاصة بدرس التصميم المتجاوب */
+
+.lesson-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.lesson-content h2 {
+    color: var(--primary);
+    margin-top: 40px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.lesson-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.code-example {
+    background-color: #f7f6f4;
+    border-right: 5px solid var(--primary-dark);
+    padding: 15px;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.code-example pre {
+    margin: 0;
+    font-family: monospace;
+    font-size: 1em;
+    color: #212529;
+}
+
+/* مثال الصندوق المتجاوب */
+.responsive-box {
+    width: 400px;
+    height: 100px;
+    background: var(--primary-gradient);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 20px auto;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+}
+
+/* تطبيق التجاوبية */
+@media (max-width: 768px) {
+    .responsive-box {
+        width: 90%; /* يصبح بعرض 90% من الشاشة */
+        background-color: #ffc107; /* يتغير اللون */
+        color: #333;
+    }
+}
+
+@media (max-width: 480px) {
+    .responsive-box {
+        height: 50px; /* يتغير الارتفاع */
+        font-size: 0.9em;
+    }
+}

@@ -1,0 +1,63 @@
+/* تنسيقات خاصة بصفحة المدونة التعليمية */
+
+.blog-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.post-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.post-card h2 {
+    color: var(--primary);
+    margin-top: 0;
+    font-size: 1.6em;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.post-meta {
+    color: #6c757d;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.post-card h2 { color: var(--primary-dark); }
+
+.post-content p {
+    color: #212529;
+    line-height: 1.6;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-dark);
+    background: transparent;
+    border: 1px solid var(--primary-dark);
+    padding: 8px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background 220ms ease, color 220ms ease, transform 220ms ease;
+}
+
+.read-more:hover {
+    background: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-3px);
+}

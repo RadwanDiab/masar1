@@ -1,0 +1,62 @@
+/* تنسيقات خاصة بدرس نموذج الصندوق */
+
+.lesson-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.lesson-content h2 {
+    color: var(--primary);
+    margin-top: 40px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.lesson-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.lesson-content ol {
+    margin-right: 20px;
+    margin-bottom: 20px;
+    list-style-type: decimal;
+}
+
+/* مثال نموذج الصندوق */
+.box-model-example {
+    /* Margin */
+    margin: 40px auto;
+    width: 300px;
+    height: 150px;
+    background-color: #f0f0f0;
+    text-align: center;
+    
+    /* Border */
+    border: 10px solid #ffc107; /* لون الحدود */
+    
+    /* Padding */
+    padding: 20px;
+    
+    /* Content */
+    box-sizing: content-box; /* الافتراضي */
+}
+
+.box-content {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.example-label {
+    text-align: center;
+    font-style: italic;
+    color: #6c757d;
+    margin-top: 10px;
+}

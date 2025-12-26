@@ -1,0 +1,242 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسار - المكتبة الرقمية</title>
+    <link rel="icon" href="assets/favicon.svg">
+    <link rel="stylesheet" href="library.style.css">
+    <link rel="stylesheet" href="style.css"> <!-- لاستخدام تنسيقات شريط التنقل المشتركة -->
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html"><img src="assets/new-logo.png" alt="شعار منصة المسار" class="logo-img"><span class="logo-text">المسار</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="courses.html">المقررات الدراسية</a></li>
+                <li><a href="library.html" class="active">المكتبة الرقمية</a></li>
+                <li><a href="blog.html">المدونة التعليمية</a></li>
+                <li><a href="about.html">من نحن / اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>المكتبة الرقمية</h1>
+      <p class="intro-text">مجموعة مختارة من الموارد التعليمية القيمة، الكتب الإلكترونية، والمقالات المتخصصة لدعم رحلتك التعليمية في مجال التقنيات الرقمية.</p>
+
+      <!-- أدوات البحث والتصفية -->
+      <section class="library-actions" aria-label="بحث وتصفية موارد المكتبة">
+        <input id="librarySearch" class="search-input" type="search" placeholder="ابحث بعنوان أو وصف المورد…" aria-label="بحث في المكتبة">
+        <div class="filter-chips" role="group" aria-label="تصفية حسب النوع">
+          <button type="button" class="library-filter-btn chip active" data-format="all" aria-pressed="true">الكل</button>
+          <button type="button" class="library-filter-btn chip" data-format="book" aria-pressed="false">كتب إلكترونية</button>
+          <button type="button" class="library-filter-btn chip" data-format="article" aria-pressed="false">مقالات</button>
+          <button type="button" class="library-filter-btn chip" data-format="guide" aria-pressed="false">أدلة/مراجع</button>
+        </div>
+      </section>
+
+        <section class="library-grid">
+            <!-- مثال على مورد في المكتبة -->
+          <div class="resource-card" data-format="guide" data-author="أحمد علي" data-year="2023" data-lang="العربية" data-tags="CSS,Flexbox,واجهات">
+                <h2>دليل CSS Flexbox الشامل</h2>
+                <p>مرجع كامل لفهم وتطبيق خصائص Flexbox في تصميم الواجهات المتجاوبة.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: أحمد علي</span>
+              <span class="meta-item">السنة: 2023</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">CSS</span>
+                <span class="tag">Flexbox</span>
+                <span class="tag">واجهات</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+            </div>
+
+          <div class="resource-card" data-format="book" data-author="سارة منصور" data-year="2022" data-lang="العربية" data-tags="تصميم,متجاوب,كتاب">
+                <h2>مقدمة في تصميم الويب المتجاوب</h2>
+                <p>كتاب إلكتروني يشرح أساسيات التصميم المتجاوب باستخدام Media Queries و Flexbox و Grid.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: سارة منصور</span>
+              <span class="meta-item">السنة: 2022</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">تصميم</span>
+                <span class="tag">متجاوب</span>
+                <span class="tag">كتاب</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+            </div>
+
+          <div class="resource-card" data-format="article" data-author="محمود رشيد" data-year="2024" data-lang="العربية" data-tags="CSS,Grid,أفضل ممارسات">
+                <h2>أفضل ممارسات CSS Grid</h2>
+                <p>مقالة متقدمة تستعرض كيفية استخدام Grid في بناء تخطيطات معقدة بكفاءة عالية.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: محمود رشيد</span>
+              <span class="meta-item">السنة: 2024</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">CSS</span>
+                <span class="tag">Grid</span>
+                <span class="tag">أفضل ممارسات</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+            </div>
+            
+            <!-- موارد إضافية -->
+          <div class="resource-card" data-format="book" data-author="نور الهادي" data-year="2021" data-lang="العربية" data-tags="أداء,ويب,تحسين">
+            <h2>أداء الويب وتحسين السرعة</h2>
+            <p>كتاب عملي يشرح تقنيات تحسين السرعة مثل ضغط الملفات، التحميل الكسول، والتخزين المؤقت.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: نور الهادي</span>
+              <span class="meta-item">السنة: 2021</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">أداء</span>
+                <span class="tag">ويب</span>
+                <span class="tag">تحسين</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+          </div>
+
+          <div class="resource-card" data-format="book" data-author="سلمة يوسف" data-year="2020" data-lang="العربية" data-tags="JavaScript,مبتدئ,تفاعلية">
+            <h2>مدخل إلى JavaScript للمبتدئين</h2>
+            <p>يأخذك خطوة بخطوة عبر المتغيرات، الدوال، التحكم في التدفق، والتعامل مع DOM.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: سلمة يوسف</span>
+              <span class="meta-item">السنة: 2020</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">JavaScript</span>
+                <span class="tag">مبتدئ</span>
+                <span class="tag">تفاعلية</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+          </div>
+
+          <div class="resource-card" data-format="guide" data-author="فريق TypeScript" data-year="2024" data-lang="الإنجليزية" data-tags="TypeScript,أنواع,دليل">
+            <h2>دليل TypeScript للمطورين</h2>
+            <p>مرجع مختصر يغطي الأنواع، الواجهات، الأصناف، والتكامل مع مشاريع JavaScript.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: فريق TypeScript</span>
+              <span class="meta-item">السنة: 2024</span>
+              <span class="meta-item">اللغة: الإنجليزية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">TypeScript</span>
+                <span class="tag">أنواع</span>
+                <span class="tag">دليل</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="https://www.typescriptlang.org/docs/handbook/intro.html" class="btn read-btn" target="_blank" rel="noopener">فتح المرجع</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+          </div>
+
+          <div class="resource-card" data-format="article" data-author="هند جمال" data-year="2025" data-lang="العربية" data-tags="UX,تجربة مستخدم,مبادئ">
+            <h2>مبادئ UX الأساسية لواجهات واضحة</h2>
+            <p>مقالة تشرح التسلسل البصري، المسافات البيضاء، والتباين للوصول إلى تجربة أفضل.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: هند جمال</span>
+              <span class="meta-item">السنة: 2025</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">UX</span>
+                <span class="tag">تجربة مستخدم</span>
+                <span class="tag">مبادئ</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://developer.mozilla.org/">رابط المقال</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+          </div>
+
+          <div class="resource-card" data-format="book" data-author="ليلى حسن" data-year="2023" data-lang="العربية" data-tags="CSS,أسرار,تصميم">
+            <h2>أسرار CSS للمصممين</h2>
+            <p>حيل وتقنيات متقدمة لتحسين الواجهات وتسهيل صيانة الأنماط.</p>
+            <div class="resource-meta" aria-label="بيانات المورد">
+              <span class="meta-item">المؤلف: ليلى حسن</span>
+              <span class="meta-item">السنة: 2023</span>
+              <span class="meta-item">اللغة: العربية</span>
+              <div class="tags" aria-label="وسوم">
+                <span class="tag">CSS</span>
+                <span class="tag">تصميم</span>
+                <span class="tag">أسرار</span>
+              </div>
+            </div>
+            <div class="resource-actions">
+              <a href="#" class="btn read-btn" data-src="https://mozilla.github.io/pdf.js/web/compressed.tracemonkey-pldi-09.pdf">تحميل / قراءة</a>
+              <button class="favorite-btn" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">⭐</button>
+            </div>
+          </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="تذييل الموقع">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo" aria-label="الرئيسية - المسار"><img src="assets/new-logo.png" alt="شعار المسار" class="footer-logo-img"></a>
+          <p>منصة "المسار" منصة تعليمية عملية تُمكّن المتعلّمين والمعلمين من الوصول إلى محتوى عملي ومنهجي.</p>
+        </div>
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="courses.html">المقررات</a></li>
+            <li><a href="library.html">المكتبة</a></li>
+            <li><a href="blog.html">المدونة</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>تواصل</h3>
+          <p>البريد: <a href="mailto:info@almasar.edu">info@almasar.edu</a></p>
+          <p>الهاتف: +966 50 123 4567</p>
+        </div>
+        <div class="footer-social">
+          <h3>تابعنا</h3>
+          <div class="social-icons" role="navigation" aria-label="روابط تواصل اجتماعي">
+            <a href="#" class="social" aria-label="Twitter"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 5.9c-.6.3-1.2.5-1.9.6.7-.4 1.2-1 1.5-1.7-.6.4-1.3.6-2 .8C18 4.7 17 4 15.8 4c-1.8 0-3.2 1.5-3.2 3.3 0 .3 0 .6.1.9C9.4 8.9 6.6 7.3 4.8 4.8c-.3.6-.5 1.2-.5 2 0 1.4.7 2.7 1.9 3.4-.6 0-1.1-.2-1.6-.4 0 1.9 1.3 3.5 3 3.9-.3.1-.7.2-1 .2-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3.1 2.3-1.1.9-2.5 1.4-4 1.4-.3 0-.6 0-.9-.1 1.5 1 3.3 1.6 5.2 1.6 6.3 0 9.8-5.3 9.8-9.9v-.5c.6-.4 1.2-1 1.6-1.6-.6.3-1.4.6-2.1.7z"/></svg></a>
+            <a href="#" class="social" aria-label="GitHub"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .5C5.7.5.9 5.3.9 11.6c0 4.7 3 8.6 7.2 10 0.5.1.7-.2.7-.5v-1.9c-2.9.6-3.6-1.2-3.6-1.2-.5-1.1-1.2-1.4-1.2-1.4-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 .1 1.7.7 2.3.9.1-.8.4-1.4.8-1.7-2.4-.3-4.9-1.2-4.9-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 .9.8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2.1-1.2 3-.9 3-.9.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.5 4.9-4.9 5.3.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.7.5 4.2-1.4 7.2-5.3 7.2-10 0-6.3-4.8-11.1-11.1-11.1z"/></svg></a>
+            <a href="#" class="social" aria-label="RSS"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.2 17.8c-.9 0-1.6.7-1.6 1.6S5.3 21 6.2 21s1.6-.7 1.6-1.6-.7-1.6-1.6-1.6zM4 10.4v2.7c4.2 0 7.6 3.4 7.6 7.6h2.7C14.3 15 9 9.7 4 10.4zM4 4v2.7c7.2 0 12.9 5.8 12.9 12.9h2.7C19.6 10.1 10.1 4 4 4z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <small>&copy; 2025 المسار. جميع الحقوق محفوظة.</small>
+          <a href="#" class="back-to-top">إلى الأعلى ↑</a>
+        </div>
+      </div>
+    </footer>
+    <!-- عارض PDF بسيط داخل الصفحة -->
+    <div id="pdfViewer" class="pdf-viewer-overlay" aria-hidden="true">
+      <div class="pdf-viewer-dialog" role="dialog" aria-modal="true" aria-label="عارض المستند">
+        <button class="pdf-close" aria-label="إغلاق">×</button>
+        <iframe class="pdf-frame" src="" title="عارض PDF" loading="lazy"></iframe>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

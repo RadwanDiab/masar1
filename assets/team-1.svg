@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Avatar 1">
+  <defs>
+    <linearGradient id="t1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7b4bd1" />
+      <stop offset="100%" stop-color="#5a2ea0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="20" fill="url(#t1)" />
+  <g fill="white" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="50%" y="62%" font-size="46">ع</text>
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+/* تنسيقات خاصة بصفحة المكتبة الرقمية */
+
+.library-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* شريط أدوات المكتبة: البحث والتصفية */
+.library-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 0 8px;
+}
+
+.search-input {
+    flex: 1 1 280px;
+    max-width: 520px;
+    padding: 12px 14px 12px 40px; /* space for icon */
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: linear-gradient(180deg, #ffffff, #f9fafb);
+    color: var(--text-body);
+    box-shadow: 0 2px 6px rgba(16,24,40,0.06);
+    transition: border-color var(--ui-duration) var(--ui-ease), box-shadow var(--ui-duration) var(--ui-ease), filter var(--ui-duration) var(--ui-ease);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%236c757d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='15' y2='15'%3E%3C/line%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left 12px center;
+}
+
+.search-input::placeholder { color: #9aa1a9; opacity: 0.9 }
+.search-input:hover { border-color: #cfd4da; filter: brightness(1.02) }
+.search-input:focus, .search-input:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(234,224,207,0.35), 0 6px 18px rgba(16,24,40,0.08);
+}
+
+/* Hide default WebKit search cancel button for consistent look */
+input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none }
+
+.filter-chips {
+    display: flex;
+    gap: 8px;
+}
+
+.chip,
+.library-filter-btn {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--bg-card);
+    color: var(--text-body);
+    cursor: pointer;
+    transition: background-color var(--ui-duration) var(--ui-ease), transform var(--ui-duration) var(--ui-ease);
+}
+
+.library-filter-btn.active {
+    background: var(--accent);
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.resource-card {
+    background-color: #fbf9f6; /* paper-like */
+    border: 1px solid #e6e1db;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    padding: 22px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.resource-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 8px 12px;
+    margin: 10px 0;
+    color: #4a4f57;
+    font-size: 0.95em;
+}
+
+.meta-item {
+    background: #fff;
+    border: 1px dashed #e6e1db;
+    border-radius: 8px;
+    padding: 6px 8px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 8px;
+    background: var(--accent);
+    color: var(--primary);
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85em;
+}
+
+.resource-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.favorite-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+    color: var(--primary);
+}
+
+.favorite-btn.active {
+    background: var(--accent);
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* عارض PDF (نافذة عائمة) */
+.pdf-viewer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.pdf-viewer-overlay.open { display: flex; }
+
+.pdf-viewer-dialog {
+    background: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.2);
+    width: min(1000px, 92vw);
+    height: min(700px, 82vh);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.pdf-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--accent);
+    color: var(--primary);
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.pdf-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.resource-card h2 {
+    color: var(--primary);
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.resource-card p {
+    color: #6c757d;
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: transparent;
+    color: var(--primary-dark);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid var(--primary-dark);
+    transition: background-color 220ms ease, color 220ms ease, transform 220ms ease, border-radius 220ms ease;
+    align-self: flex-start;
+    font-weight:700;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-3px);
+    border-radius: 12px;
+}
+
+/* تنسيقات التجاوبية (Responsiveness) */
+@media (max-width: 768px) {
+    .library-grid {
+        grid-template-columns: 1fr; /* عمود واحد على الشاشات الصغيرة */
+    }
+    .library-actions {
+        gap: 10px;
+    }
+}
